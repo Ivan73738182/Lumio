@@ -5,6 +5,7 @@
 
     <application
         android:label="Lumio"
+        android:icon="@drawable/ic_launcher"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.NoActionBar">
 
